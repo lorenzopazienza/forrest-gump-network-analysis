@@ -1,7 +1,7 @@
 # Case study on the Forrest Gump interaction network
 
 ## Overview
-This project explores the structure of the *Forest Gump* character interaction network using techniques from Social Network Analysis (SNA).
+This project explores the structure of the *Forrest Gump* character interaction network using techniques from Social Network Analysis (SNA).
 
 The analysis focuses on:
 - community detection,
@@ -11,6 +11,8 @@ The analysis focuses on:
 - graph visualization.
 
 The project was developed using Python, NetworkX, and Gephi.
+
+To run the notebook, install the requirements (`pip install -r requirements.txt`) and open `notebook/notebook.ipynb` from the `notebook/` folder.
 
 ---
 
@@ -35,7 +37,7 @@ The project was developed using Python, NetworkX, and Gephi.
 ---
 
 ## Dataset
-The dataset represents interactions between characters from the movie *Forest Gump*.
+The dataset represents interactions between characters from the movie *Forrest Gump*.
 
 - `nodes.csv` → characters
 - `edges.csv` → interactions between characters
@@ -47,10 +49,11 @@ The dataset represents interactions between characters from the movie *Forest Gu
 ```text
 ├── data/
 │   ├── nodes.csv
-│   └── edges.csv
+│   ├── edges.csv
+│   └── gprops.csv
 │
 ├── notebook/
-│   └── Notebook.ipynb
+│   └── notebook.ipynb
 │
 ├── figures/
 │   └── Gephi_Graph.png
@@ -63,4 +66,4 @@ The dataset represents interactions between characters from the movie *Forest Gu
 
 ## Author
 Lorenzo Pazienza  
-BSc in Management and Artificial Intelligence — LUISS Guido Carli
+BSc in Management and Artificial Intelligence, LUISS Guido Carli
