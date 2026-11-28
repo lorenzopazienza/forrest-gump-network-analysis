@@ -58,12 +58,25 @@ The dataset represents interactions between characters from the movie *Forrest G
 ├── figures/
 │   └── Gephi_Graph.png
 │
+├── LICENSE
 ├── README.md
 └── requirements.txt
 ```
 
 ---
 
-## Author
-Lorenzo Pazienza  
-BSc in Management and Artificial Intelligence, LUISS Guido Carli
+## Team
+
+Group project for the Social Network Analysis course (BSc in Management and Artificial Intelligence, Luiss Guido Carli):
+
+- Lorenzo Pazienza
+- Claudio De Acutis
+- Alessandro Vertunni
+- Lavinia Bertelli
+- Ruben Arena
+
+---
+
+## License
+
+MIT License, see [`LICENSE`](LICENSE). The network data in `data/` is not covered by this license.
