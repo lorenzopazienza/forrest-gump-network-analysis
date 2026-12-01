@@ -1,5 +1,9 @@
 # Case study on the Forrest Gump interaction network
 
+Group project, Social Network Analysis (Prof. Xavier Venel), BSc in Management and Artificial Intelligence, Luiss Guido Carli University, Rome, academic year 2025/2026.
+
+**Team:** Ruben Arena, Lavinia Bertelli, Claudio De Acutis, Lorenzo Pazienza (group leader), and Alessandro Vertunni
+
 ## Overview
 This project explores the structure of the *Forrest Gump* character interaction network using techniques from Social Network Analysis (SNA).
 
@@ -62,18 +66,6 @@ The dataset represents interactions between characters from the movie *Forrest G
 ├── README.md
 └── requirements.txt
 ```
-
----
-
-## Team
-
-Group project for the Social Network Analysis course (BSc in Management and Artificial Intelligence, Luiss Guido Carli):
-
-- Lorenzo Pazienza
-- Claudio De Acutis
-- Alessandro Vertunni
-- Lavinia Bertelli
-- Ruben Arena
 
 ---
 
